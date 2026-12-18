@@ -46,14 +46,14 @@ class MainActivity : Activity() {
 
         hostInput = EditText(this).apply {
             hint = "서버 주소 (예: 192.168.0.10)"
-            singleLine = true
+            setSingleLine(true)
             setText(prefs.getString("host", ""))
         }
         root.addView(hostInput, matchWidth())
 
         portInput = EditText(this).apply {
             hint = "포트 (예: 9943)"
-            singleLine = true
+            setSingleLine(true)
             inputType = android.text.InputType.TYPE_CLASS_NUMBER
             setText(prefs.getString("port", "9943"))
         }
